@@ -1,0 +1,187 @@
+
+* {  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+  
+
+body {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    background-color: rgb(255, 0, 0);
+    padding: 8px 50px;
+    justify-content: space-between;
+    
+}
+
+
+
+.nav-menu {
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+.nav-menu a {
+    padding: 0% 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: #000000;
+    transition: all 0.1s ease;
+    font-size: 1.0em;
+    font-weight: 600;
+    white-space: nowrap;
+    
+}
+
+.nav-menu :hover{
+    color: rgb(255, 0, 0);
+}
+
+
+
+.search-bar {
+    text-align: center;
+    border: none;
+}
+
+.logo{
+    margin-left: 5px;
+}
+
+.linha{
+    display: flex;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.288);
+    padding: 1px 50px;
+    justify-content: space-between;
+}
+
+.linha2{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    background-color:rgb(0, 0, 0);
+    padding: 1px 50px;
+    justify-content: space-between;
+}
+body{
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:"wdth" 100;
+} 
+
+.conteudo-principal {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 80px); 
+    padding: 20px;
+}
+
+.secao-contato {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+.titulo-contato {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+.formulario-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.botao-enviar {
+    padding: 15px 25px;
+    border: none;
+    background-color: #e02424;
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.botao-enviar:hover {
+    background-color: #c01e1e;
+}
+
+footer{
+    margin-top: 300px;
+}
+
+footer {
+    background-color: #ff0000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer a {
+    color: #000000;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+.social {
+    margin-top: 10px;
+}
+.test{
+    text-decoration: none;
+}

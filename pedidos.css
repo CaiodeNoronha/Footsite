@@ -1,0 +1,167 @@
+
+* {  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+  
+
+body {
+    font-family: var(--font-primary);
+    font-size: var(--font-size-base);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    background-color: rgb(255, 0, 0);
+    padding: 8px 50px;
+    justify-content: space-between;
+    
+}
+
+
+
+.nav-menu {
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 5px;
+}
+.nav-menu a {
+    padding: 0% 30px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: #000000;
+    transition: all 0.1s ease;
+    font-size: 1.0em;
+    font-weight: 600;
+    white-space: nowrap;
+    
+}
+
+.nav-menu :hover{
+    color: rgb(255, 0, 0);
+}
+
+
+
+.search-bar {
+    text-align: center;
+    border: none;
+}
+
+.logo{
+    margin-left: 5px;
+}
+.conteudo h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tabela-pedidos {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 0 10px #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table thead {
+    background-color: #f1f1f1;
+}
+
+table th, table td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+table input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    text-align: center;
+}
+
+table button {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+table button:hover {
+    background-color: darkred;
+}
+
+.total {
+    text-align: right;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.botoes {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.botoes button[type="submit"] {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.botoes button:hover {
+    background-color: darkred;
+}
+
+
+footer{
+    margin-top: 300px;
+}
+
+footer {
+    background-color: #ff0000;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer a {
+    color: #000000;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+.social {
+    margin-top: 10px;
+}
+.test{
+    text-decoration: none;
+}
